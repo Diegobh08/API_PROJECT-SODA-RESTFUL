@@ -1,6 +1,8 @@
 # Proyectos de Consultas a APIs Públicas 
 
 ![Panel](Screenshots/Panel.png)
+
+
 Este repositorio contiene **dos proyectos** que consultan APIs públicas:
 - **TMDB API**: Top 10 películas por año.
 - **API SODA Colombia**: Filtro de proyectos de investigación (Datos Abiertos).
